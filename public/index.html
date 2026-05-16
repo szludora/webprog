@@ -1,11 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta name="author" content="Szlucska Dóra">
+  <title>Blog Platform</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  
+  <header>
+    <h1>Modern Blog</h1>
+    <div id="auth-panel">
+      <span id="user-display"></span>
+      <button id="logout-btn" class="hidden">Kijelentkezés</button>
+      <div id="login-form-inline">
+        <input type="text" id="auth-username" placeholder="Felhasználónév">
+        <input type="password" id="auth-password" placeholder="Jelszó">
+        <button id="login-btn">Belépés</button>
+        <button id="register-btn">Regisztráció</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- create new - only visible after login -->
+    <section id="new-post-section" class="hidden card">
+      <h2>Új bejegyzés létrehozása</h2>
+      <input type="text" id="post-title" placeholder="Bejegyzés címe">
+      <textarea id="post-content" placeholder="Bejegyzés tartalma" rows="4"></textarea>
+      <button id="submit-post-btn">Közzététel</button>
+    </section>
+
+    <!-- feeds -->
+    <section id="blog-posts">
+      <h2>Legfrissebb bejegyzések</h2>
+      <div id="posts-container"><!-- dynamicly loaded datas --></div>
+    </section>
+
+    <!-- comments -->
+    <section id="post-detail-section" class="hidden card">
+      <button id="back-btn">← Vissza a listához</button>
+      <article id="detailed-post">
+        <!-- dynamic part -->
+      </article>
+      <hr>
+      <h3>Kommentek</h3>
+      <div id="comments-container"></div>
+      <div class="comment-input-zone">
+        <textarea id="comment-text" placeholder="Írj egy kommentet..." rows="2"></textarea>
+        <button id="submit-comment-btn">Küldés</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Reszponzív Blog Platform. Minden jog fenntartva.</p>
+  </footer>
+
+  <script src="app.js"></script>
 </body>
+
 </html>
