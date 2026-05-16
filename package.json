@@ -1,0 +1,25 @@
+{
+  "name": "egyszeru-blog-platform",
+  "version": "1.0.0",
+  "description": "Egyetemi projekthez egy beadandó feladat - blog platform megvalósítása",
+  "main": "server.js",
+  "scripts": {
+    "init-db": "node init-db.js",
+    "start": "node server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "sequelize": "^6.37.3",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
